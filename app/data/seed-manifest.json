@@ -1,0 +1,9 @@
+{
+  "catalogVersion": "pilot-1",
+  "status": "pilot-unverified",
+  "targetJoyokanjiCount": 2136,
+  "includedPilotEntries": 8,
+  "sources": [],
+  "licenseVerification": "pending",
+  "notes": "Demonstration entries only. No official source or JLPT level is claimed."
+}
